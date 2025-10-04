@@ -1,0 +1,50 @@
+.content-1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.item{
+    border: 2px solid rgb(137, 191, 239);
+    border-radius: 10px;
+    width: 250px;
+    background-color: rgba(0, 0, 0, 0.256);
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+#title{
+    font-size:larger;
+    font-style:normal;
+    color: blue;
+}
+#btn{
+    background-color: rgb(64, 64, 236);
+    color: white;
+    width: 100px;
+    height: 20px;
+    border: 0px solid;
+    border-radius: 2px;
+}
+.addtask{
+    text-align: center;
+    justify-content: center;
+
+}
+#addt{
+    font-size:x-large;
+}
+#bhead{
+    padding-top: 30px;
+    text-align: center;
+    justify-content: center;
+}
+#delimg{
+    cursor: pointer;
+}
+#editimg{
+    cursor: pointer;
+    border-radius: 15px;
+}
+#moveimg{
+    cursor: pointer;
+    border-radius: 15px;
+}

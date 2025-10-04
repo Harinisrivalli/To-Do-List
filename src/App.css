@@ -1,0 +1,10 @@
+body{
+  background-image: url('../image/bg.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 200vh;
+}
+#heading{
+  text-align: center;
+  align-items: center;
+}
